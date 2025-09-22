@@ -49,7 +49,7 @@ section button:active{background-color: lightblue;}
 .blogButton{background-color: black; font-size: 1.5vw; border: 0.3vw black solid; width: 20vw;}
 .blogButton:hover{background-color: white; color: black;}
 .blogButton:active{background-color: lightgray; color: black;}
-form input{border: 2px solid rgb(50, 50, 50); padding: 5vw; text-align: center; font-family: sans-serif; width: 75vw; margin: 10px; outline: none;}
+form input{border: 2px solid rgb(50, 50, 50); padding: 5vw; text-align: center; font-family: sans-serif; width: 75vw; margin: 10px; outline: none; font-size: 2.5vw;}
 #textBox{height: 30vw;}
 #submitButton{background-color: rgb(50, 50, 50); font-size: 3vw; border: 0.5vw rgb(50, 50, 50) solid; width: 20vw; color: white; font-family: sans-serif; padding: 4vw;}
 #submitButton:hover{background-color: white; color: black;}
