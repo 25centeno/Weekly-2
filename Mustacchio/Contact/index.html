@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+    <head>
+
+        <meta charset="utf-8">
+
+        <title>Mustacchio</title>
+
+        <link rel="stylesheet" type="text/css" href="../../stylesheet.css">
+
+    </head>
+
+    <body>
+
+        <header>
+
+            <img src="https://github.com/mainulkdr/lecture-resource/blob/main/CSET-110/Assessment-1%20Resource/images/logo.jpg?raw=true">
+
+            <nav>
+
+                <ul>
+
+                    <li><a onclick="smartHref(1)">home</a></li>
+
+                    <li><a onclick="smartHref(2)">about</a></li>
+
+                    <li><a onclick="smartHref(3)">gallery</a></li>
+
+                    <li><a onclick="smartHref(4)">blog</a></li>
+
+                    <li><a id="pageCurrentlyOn" onclick="smartHref(5)">contact</a></li>
+
+                </ul>
+
+            </nav>
+
+        </header>
+
+        <article>
+
+            <section>
+
+                <h2>LETS KEEP IN TOUCH</h2>
+
+                <form method="post" action="test@test.com">
+
+                    <input name="Name" type="text" placeholder="Name">
+
+                    <br>
+
+                    <input name="Address" type="text" placeholder="Address">
+
+                    <br>
+
+                    <input name="Email" type="email" placeholder="Email">
+
+                    <br>
+
+                    <input name="Phone" type="text" placeholder="Phone Number">
+
+                    <br>
+
+                    <input id="textBox" name="Message" type="text" placeholder="Message">
+
+                    <br>
+
+                    <input id="submitButton" name="Submit" type="submit" value="SEND">
+
+                </form>
+
+            </section>
+
+        </article>
+
+        <footer>
+
+            <div>
+
+                <img id="tweet" src="../../blank.png">
+
+                <img id="face" src="../../blank.png">
+
+                <img id="google" src="../../blank.png">
+
+                <img id="pin" src="../../blank.png">
+
+            </div>
+
+            <p>&copy; 2023 Mustacchio. All Rights Reserved.</p>
+
+        </footer>
+
+        <script src="../../smartHrefScript.js"></script>
+
+    </body>
+
+</html>

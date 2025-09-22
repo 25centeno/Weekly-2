@@ -1,0 +1,71 @@
+/* All */
+*{box-sizing: border-box;}
+
+/* Html */
+html{text-align: center;}
+
+/* Body */
+body{margin: 0; background-color: white;}
+
+/* Header */
+header{padding: 100px 0px 20px 0px;}
+header img{width: 50vw;}
+
+/* Nav */
+nav{padding: 20px 0px;}
+nav *{font-family:sans-serif; font-variant: small-caps; font-weight: 900;}
+nav ul{list-style: none; padding-left: 0;}
+nav li{display: inline; padding: 0vw 3vw;}
+nav a{color: black; text-decoration: none; font-size: 2.5vw;}
+nav a:hover{color: deepskyblue; cursor: pointer;}
+nav a:active{color: skyblue;}
+#pageCurrentlyOn{color: deepskyblue;}
+#pageCurrentlyOn:hover{color: skyblue;}
+#pageCurrentlyOn:active{color: lightblue;}
+
+/* Section */
+section{margin-bottom: 50px;}
+section h1{background-color: white; font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; padding: 1vw 2vw; color: black;}
+section h2{background-color: black; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; color: white; padding: 1vw 2vw; display: inline-block; font-size: 5vw;}
+section h3{font-family: sans-serif; font-size: 2.5vw;}
+section p{font-family: sans-serif; font-size: 1.75vw;}
+section button{background-color: deepskyblue; color: white; border: none; padding: 2vw; font-size: 1.75vw;}
+section button:hover{background-color: skyblue; cursor: pointer;}
+section button:active{background-color: lightblue;}
+#TextIntoImage{display: inline; position: absolute; text-align: left; right: 5vw; font-size: 1.75vw;}
+#TextIntoImage p{background-color: rgb(50, 50, 50); color: white; font-family: sans-serif; padding: 1vw 2vw;}
+.ThreeImages img{border: solid rgb(50, 50, 50) 2px;}
+.ThreeImages h1{font-size: 2vw;}
+.ThreeImages div{width: 25%; display: inline-block; margin: 0px 10px;}
+.linkFake{color: black; text-decoration: underline;}
+.linkFake:hover{color: deepskyblue;}
+.linkFake:active{color: skyblue;}
+#Hero{width: 80%; border: rgb(50, 50, 50) solid 2px;}
+.blog{display: flex; padding: 0px 10vw;}
+.blog h1{font-size: 1.5vw;}
+.blog p{font-size: 1.25vw;}
+.threethree{border: 2px rgb(50, 50, 50) solid; border-right: 1px rgb(50, 50, 50) solid; width: 40%;}
+.sixsix{border: 2px rgb(50, 50, 50) solid; border-left: 1px rgb(50, 50, 50) solid; width: 60%;}
+.blogButton{background-color: black; font-size: 1.5vw; border: 0.3vw black solid; width: 20vw;}
+.blogButton:hover{background-color: white; color: black;}
+.blogButton:active{background-color: lightgray; color: black;}
+form input{border: 2px solid rgb(50, 50, 50); padding: 5vw; text-align: center; font-family: sans-serif; width: 75vw; margin: 10px; outline: none;}
+#textBox{height: 30vw;}
+#submitButton{background-color: rgb(50, 50, 50); font-size: 3vw; border: 0.5vw rgb(50, 50, 50) solid; width: 20vw; color: white; font-family: sans-serif; padding: 4vw;}
+#submitButton:hover{background-color: white; color: black;}
+#submitButton:active{background-color: lightgray; color: black;}
+
+/* Footer */
+footer{background-color: rgb(50, 50, 50); padding: 20px 10%;}
+footer div{position: absolute; right: 10%;}
+footer div img{width: 5vw;}
+footer p{text-align: left; color: white; font-family: sans-serif; font-size: 1.75vw;}
+#tweet{background-image: url("https://github.com/mainulkdr/lecture-resource/blob/main/CSET-110/Assessment-1%20Resource/images/icons/icon-twitter.jpg?raw=true")}
+#tweet:hover{background-image: url("https://github.com/mainulkdr/lecture-resource/blob/main/CSET-110/Assessment-1%20Resource/images/icons/icon-twitter-hover.jpg?raw=true");}
+#face{background-image: url("https://github.com/mainulkdr/lecture-resource/blob/main/CSET-110/Assessment-1%20Resource/images/icons/icon-facebook.jpg?raw=true");}
+#face:hover{background-image: url("https://github.com/mainulkdr/lecture-resource/blob/main/CSET-110/Assessment-1%20Resource/images/icons/icon-facebook-hover.jpg?raw=true");}
+#google{background-image: url("https://github.com/mainulkdr/lecture-resource/blob/main/CSET-110/Assessment-1%20Resource/images/icons/icon-googleplus.jpg?raw=true");}
+#google:hover{background-image: url("https://github.com/mainulkdr/lecture-resource/blob/main/CSET-110/Assessment-1%20Resource/images/icons/icon-googleplus-hover.jpg?raw=true");}
+#pin{background-image: url("https://github.com/mainulkdr/lecture-resource/blob/main/CSET-110/Assessment-1%20Resource/images/icons/icon-pinterest.jpg?raw=true");}
+#pin:hover{background-image: url("https://github.com/mainulkdr/lecture-resource/blob/main/CSET-110/Assessment-1%20Resource/images/icons/icon-pinterest-hover.jpg?raw=true");}
+#pin, #google, #face, #tweet{background-size: contain; cursor: pointer;}
